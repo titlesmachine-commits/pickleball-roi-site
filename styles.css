@@ -451,7 +451,7 @@ section {
   gap: 0.35rem;
 }
 
-.plan.bundle {
+.plan.pro {
   border: 2px solid var(--navy);
   background: #f8fbff;
 }
@@ -615,12 +615,6 @@ section {
 
   .features {
     grid-template-columns: repeat(3, 1fr);
-  }
-}
-
-@media (min-width: 1100px) {
-  .plans {
-    grid-template-columns: repeat(4, 1fr);
   }
 }
 
