@@ -9,7 +9,9 @@ Static site for [pickleball-roi.com](https://pickleball-roi.com/). Plain HTML an
 | `/support/` | Support and FAQ |
 | `/terms/` | Terms of use |
 
-`CNAME` contains `pickleball-roi.com`. `.nojekyll` tells GitHub Pages to serve the files as they are. Styles and links use root paths (`/styles.css`, `/privacy/`, `/support/`, `/terms/`), so the site is meant to be hosted at the domain root.
+`CNAME` contains `pickleball-roi.com`. `.nojekyll` tells GitHub Pages to serve the files as they are. Styles, screenshots, icons, and links use root paths (`/styles.css`, `/assets/`, `/privacy/`, `/support/`, `/terms/`), so the site is meant to be hosted at the domain root.
+
+Store badges on the homepage are coming-soon labels until the listings are live. The HTML comment above those badges has the App Store URL for Apple ID `6848994675` and the Google Play URL for package `com.pickleballroi.app`.
 
 Use `https://pickleball-roi.com/privacy/` as the privacy policy URL and `https://pickleball-roi.com/support/` as the support URL in App Store Connect and the Play Console.
 
